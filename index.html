@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf0eb">
+<title>Noor 3einy ♡</title>
+<style>
+:root{--rose:#d99aa5;--deep:#8e5966;--paper:#fffaf6;--ink:#49383b}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:Tahoma,Arial,sans-serif;background:#fbf0eb;line-height:1.9}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 15% 20%,#f4d9dc 0 2px,transparent 3px),radial-gradient(circle at 80% 70%,#e9c8cd 0 2px,transparent 3px),linear-gradient(145deg,#fff9f3,#f8e8e8);background-size:90px 90px,110px 110px,cover}
+main{max-width:520px;margin:auto;min-height:100vh;padding:24px 15px 110px}
+.panel{background:rgba(255,250,246,.95);border:1px solid #f0d9d8;border-radius:22px;box-shadow:0 8px 25px #8e59661a;padding:23px;margin:18px 0}
+.center{text-align:center}
+.en{font-family:Georgia,serif;letter-spacing:2px;color:var(--deep)}
+.brand{padding:32px 20px 25px}
+.brand-title{font-family:Georgia,serif;font-size:clamp(40px,11vw,62px);font-weight:bold;letter-spacing:2px;color:#a45f70;line-height:1.15;text-shadow:0 3px 0 #f3dadd,0 8px 20px #b8798733}
+.initials{font-family:Georgia,serif;font-size:29px;letter-spacing:9px;color:#bd8290;margin-top:10px}
+h1{font-size:27px;color:var(--deep);margin:8px 0}
+h2{font-size:21px;color:var(--deep);margin:0 0 13px}
+input{width:100%;max-width:260px;padding:13px;border-radius:25px;border:1px solid #e7c9ca;background:#fff;text-align:center;font-size:16px;outline:none}
+button{border:0;border-radius:28px;background:linear-gradient(135deg,#d99aa5,#a85f72);color:white;padding:14px 25px;font-weight:bold;font-size:15px;cursor:pointer;box-shadow:0 7px 18px #a85f7233;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-2px);box-shadow:0 10px 22px #a85f7244}
+.small{font-size:12px;color:#a47c83}
+#content{display:none}
+.envelope{font-size:62px;margin:12px 0}
+.type{min-height:58px;white-space:pre-wrap;font-size:17px;text-align:center}
+.type:after{content:"|";color:#b96c7d;animation:blink .8s infinite}
+@keyframes blink{50%{opacity:0}}
+.story-photo{width:100%;display:block;object-fit:cover;border-radius:15px;max-height:560px}
+.photo-card{padding:14px;margin:20px 0}
+.caption{min-height:55px;padding:8px 4px 2px;text-align:center;font-size:16px}
+.divider{color:#c58a95;text-align:center;letter-spacing:9px;margin:12px}
+.player{position:fixed;bottom:0;left:0;right:0;background:#fffaf4ee;border-top:1px solid #ecd4d5;padding:8px 12px;z-index:4;backdrop-filter:blur(8px)}
+.player-inner{max-width:520px;margin:auto;display:flex;align-items:center;gap:8px}
+.player-inner span{font-size:12px;color:var(--dark);white-space:nowrap}
+.player audio{width:100%;min-width:0;height:36px}
+#letterArea{display:none;margin-top:20px}
+#letterArea .panel{margin-top:0}
+.letter-intro{font-size:19px;color:#8e5966;font-weight:bold}
+.letter-copy{text-align:right;line-height:2.15;font-size:16px}
+.letter-copy .type{text-align:right;min-height:0}
+@media(prefers-reduced-motion:reduce){.type:after{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <section class="panel center brand">
+    <div class="brand-title">Noor 3einy</div>
+    <div class="initials">M &amp; N</div>
+    <div class="divider">♡ ♡ ♡</div>
+    <div class="en">my everything ❤️</div>
+  </section>
+
+  <section class="panel center" id="lock">
+    <div class="envelope">✉️</div>
+    <div class="small">ENTER THE SECRET WORD</div>
+    <input id="password" type="password" placeholder="password" autocomplete="off">
+    <br><button id="unlock">Open my heart ♡</button>
+    <div class="small" id="error" aria-live="polite"></div>
+  </section>
+
+  <div id="content">
+    <section class="panel center">
+      <div class="en">for you ❤️</div>
+      <h1>كل سنة وانتي طيبة ❤️</h1>
+      <div class="type" data-text="حبيت أعملك حاجة بسيطة مخصوص ليكي، ونحط فيها صورنا وذكرياتنا الحلوة. كل سنة وانتي طيبة يا قلبي ❤️"></div>
+      <div class="divider">♡ ♡ ♡</div>
+      <div class="small">3 DECEMBER · OUR STORY</div>
+    </section>
+
+    <section class="panel center">
+      <h2>حكايتنا بدأت ❤️</h2>
+      <div class="type" data-text="من أول مرة كلمتك، مكنتش أعرف إنك هتبقي قريبة من قلبي بالشكل ده… وإن أبسط تفاصيلك هتبقى مهمة عندي ❤️"></div>
+    </section>
+
+    <section class="panel photo-card">
+      <div class="type caption" data-text="أول خروجة لينا… ❤️"></div>
+      <img class="story-photo" src="assets/photo-1.jpg" alt="صورة من أول خروجة">
+    </section>
+    <section class="panel photo-card">
+      <div class="type caption" data-text="ذكرى صغيرة من يوم بحبه وبحب إنه كان معاكي ❤️"></div>
+      <img class="story-photo" src="assets/photo-2.jpg" alt="صورة من أول خروجة">
+    </section>
+    <section class="panel photo-card">
+      <div class="type caption" data-text="ويا رب يبقى لينا صور وذكريات كتير أحلى من دي ❤️"></div>
+      <img class="story-photo" src="assets/photo-3.jpg" alt="صورتنا معًا في أول خروجة">
+    </section>
+
+    <section class="panel center">
+      <button id="messageButton">Message ❤️</button>
+      <div id="messageArea" style="display:none">
+        <div class="panel center">
+          <div class="letter-intro type" data-text="أنا بقوله من قلبي… بحبك يا أحلى حاجة حصلتلي في حياتي ❤️"></div>
+          <button id="nextButton" style="display:none">Next ♡</button>
+        </div>
+      </div>
+      <div id="letterArea" style="display:none">
+        <div class="panel">
+          <div class="en center">❤️ message ❤️</div>
+          <div class="letter-copy">
+            <div class="type" data-text="مش عارف أبدأ منين ولا أقولك إيه، بس عايزك تقري كل كلمة هنا وتعرفي إنها طالعة من قلبي بجد.\n\nمن أول مرة كلمتك مكنتش أعرف إنك هتبقي قريبة مني بالشكل ده، مع إن بقالنا مش وقت طويل بنتكلم، بس في وقت قليل قدرتي تفرقي معايا وتبقي حد مهم عندي أوي. حبيت طريقتك، كلامك، ضحكتك، هزارك، واهتمامك، وحبيت تفاصيلك الصغيرة اللي يمكن إنتي متاخديش بالك منها.\n\nبحب أسمع منك، وأعرف يومك كان عامل إزاي، وإيه اللي فرحك وإيه اللي مضايقك، وبحب لما تحكيلي عن أي حاجة حصلت معاكي. مش لازم يكون عندك كلام مهم أو حكاية كبيرة، أنا بحب أسمعك لمجرد إنك إنتي اللي بتحكي.\n\nأنا عايزك تعرفي إنك غالية عندي، وإن وجودك بيفرق معايا بجد. عايز أهتم بيكي وأسأل عليكي وأطمن عليكي، وأكون موجود في تفاصيل يومك الحلوة والصعبة. وعايزك تحسي إنك تقدري تتكلمي معايا براحتك، وإن كلامك ومشاعرك دايمًا ليهم قيمة عندي.\n\nونفسي تبقي ليا، مش بمعنى إنك تتغيري أو تتنازلي عن نفسك، لكن بمعنى إننا نختار بعض من قلبنا، ونبقى لبعض بجد، ونحافظ على اللي بينا. نفسي أبقى الشخص اللي تحبي تشاركيه تفاصيلك، واللي تلاقي معاه راحة واهتمام، ونفضل نفهم بعض ونقرب من بعض أكتر.\n\nأنا عارف إن مفيش علاقة من غير اختلافات، ومش مستني كل حاجة تبقى مثالية، بس نفسي لما يحصل أي خلاف نعرف نتكلم ونسمع بعض ونوصل لحل، من غير ما ننسى إن في بينا حاجة حلوة تستاهل نحافظ عليها.\n\nونفسي نعمل ذكريات كتير سوا، نخرج ونضحك ونهزر، وناخد صور أكتر، وكل مرة نفتكر موقف قديم نضحك عليه. نفسي بعد وقت طويل نبص للصور دي ونفتكر قد إيه كانت بدايتنا بسيطة وقد إيه كنا مبسوطين بكل تفصيلة صغيرة.\n\nكل سنة وانتي طيبة يا حبيبتي. يا رب سنتك الجديدة تبقى مليانة فرحة وراحة ونجاح، وتحققي كل حاجة نفسك فيها، وتفضلي دايمًا مبسوطة ومطمنة. تستاهلي كل حاجة حلوة في الدنيا.\n\nأنا مبسوط إنك دخلتي حياتي، ومبسوط إني عرفتك، وبحب إنك إنتي الشخص اللي نفسي أكمل معاه وأشاركه أيام كتير جاية. يمكن لسه قدامنا وقت وذكريات كتير، بس أنا متحمس لكل حاجة حلوة ممكن نعيشها سوا.\n\nبحبك أوي، وبحب طريقتك، وبحب إنك إنتي… ويا رب أفضل دايمًا سبب في ضحكتك، وتفضلي إنتي كمان سبب في حاجات حلوة كتير في أيامي. ❤️❤️"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="player" id="player" style="display:none">
+  <div class="player-inner">
+    <span>كلمة · رامي صبري</span>
+    <audio id="song" controls loop preload="auto">
+      <source src="assets/kelma.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</div>
+<script>
+const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+async function typeText(el){
+  if(el.dataset.done) return;
+  el.dataset.done="1";
+  const text=el.dataset.text || "";
+  el.textContent="";
+  for(const ch of text){
+    el.textContent+=ch;
+    await wait(ch==="\n"?330:38);
+  }
+  el.classList.remove("type");
+}
+async function revealVisible(){
+  const items=[...document.querySelectorAll("#content .type")];
+  for(const el of items){
+    if(el.closest("#letterArea") && document.getElementById("letterArea").style.display==="none") continue;
+    const rect=el.getBoundingClientRect();
+    if(rect.top < window.innerHeight+80 && rect.bottom > -80) await typeText(el);
+  }
+}
+document.getElementById("unlock").addEventListener("click", async ()=>{
+  if(document.getElementById("password").value.toLowerCase()!=="love"){
+    document.getElementById("error").textContent="الكلمة مش مظبوطة، جربي تاني ❤️"; return;
+  }
+  document.getElementById("lock").style.display="none";
+  document.getElementById("content").style.display="block";
+  document.getElementById("player").style.display="block";
+  const audio=document.getElementById("song");
+  audio.addEventListener("loadedmetadata", async ()=>{
+    try { audio.currentTime=30; await audio.play(); }
+    catch(e){ /* browser may require an extra tap */ }
+  }, {once:true});
+  if(audio.readyState >= 1){
+    try { audio.currentTime=30; await audio.play(); }
+    catch(e){ /* browser may require an extra tap */ }
+  } else { audio.load(); }
+  await revealVisible();
+  window.addEventListener("scroll",revealVisible,{passive:true});
+});
+document.getElementById("password").addEventListener("keydown",e=>{if(e.key==="Enter")document.getElementById("unlock").click()});
+document.getElementById("messageButton").addEventListener("click",async()=>{
+  const area=document.getElementById("messageArea");
+  area.style.display="block";
+  document.getElementById("messageButton").style.display="none";
+  area.scrollIntoView({behavior:"smooth",block:"start"});
+  await wait(350);
+  await revealVisible();
+  document.getElementById("nextButton").style.display="inline-block";
+});
+document.getElementById("nextButton").addEventListener("click",async()=>{
+  const area=document.getElementById("letterArea");
+  area.style.display="block";
+  document.getElementById("nextButton").style.display="none";
+  area.scrollIntoView({behavior:"smooth",block:"start"});
+  await wait(350);
+  await revealVisible();
+});
+</script>
+</body>
+</html>
